@@ -1,0 +1,2 @@
+Welcome to the Pinetwork-indonesia-era-4.0 wiki!
+Pi adalah mata uang digital baru yang dikembangkan oleh Stanford PhD, dengan lebih dari 25 juta anggota di seluruh dunia. Untuk mengklaim Pi Anda, ikuti tautan ini https://minepi.com/denipradi00 dan gunakan nama pengguna saya (denipradi00) sebagai kode undangan Anda.
